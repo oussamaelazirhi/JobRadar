@@ -1,0 +1,36 @@
+﻿# Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+# Node.js
+node_modules/
+dist/
+npm-debug.log*
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# RAG and local databases
+chroma_db/
+**/chroma_db/
+*.sqlite
+*.sqlite3
+
+# Uploaded documents and personal data
+uploads/
+**/uploads/
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
